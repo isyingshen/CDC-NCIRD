@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_macro_char2num",
+  "source_file": "Macros/char2num.sas",
+  "source_blob_sha": "915a2b480f947cf905ec506cea30738756245931",
+  "source_commit": "ccd0cb150d226b8211c0f58dcbc39757eec942b9",
+  "notes": "char2num converts a character column to numeric via input(&col,2.) and renames it back in place. Mocked an 8-row case_extract with a 2-char age field ('07' etc.) and called the macro unmodified; output shows the leading zero dropped as expected."
+}

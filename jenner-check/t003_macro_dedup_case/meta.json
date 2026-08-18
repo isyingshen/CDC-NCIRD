@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro_dedup_case",
+  "source_file": "Macros/dedup_case.sas",
+  "source_blob_sha": "7a8407a87e5ec5f644ce4cbbeaa0bf43a366721b",
+  "source_commit": "ccd0cb150d226b8211c0f58dcbc39757eec942b9",
+  "notes": "dedup_case sorts NNAD-style case records by a derived match key (favoring HL7 over NETSS duplicates, newer over older) and keeps one row per key, dropping X/PHC178 rows. Mocked a 7-row raw_cases table mixing HL7 and NETSS records sharing keys; the macro's own &&formout double-ampersand indirection is preserved as written (supplied via a %let, not fixed). Output: 4 of 7 rows survive, matching the macro's stated precedence rules."
+}

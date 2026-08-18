@@ -1,0 +1,10 @@
+                                         mapping_validation after validate_date
+
+results_netss_onset_dt  caseid  netss_onset_dt  hl7_onset_dt
+Date_Both values        C00001  20230401        20230401
+Date_Unknown            C00002  99999999        20230502
+Date_Both missing       C00003
+Date_NETSS only         C00004  20230115
+Date_HL7 only           C00005                  20230228
+Date_Both values        C00006  20230601        20230615
+

@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA raw_cases
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote raw_cases (7 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA formin_11065 error_nokey
+
+NOTE: Multi-output DATA step splits stream into: formin_11065 error_nokey
+
+NOTE: Read 7 rows from raw_cases.
+NOTE: Wrote formin_11065 (7 rows, 11 columns).
+NOTE: Wrote error_nokey (0 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=formin_11065
+
+NOTE: Read 7 rows from formin_11065.
+NOTE: Wrote formin_11065 (7 rows, 11 columns).
+NOTE: TAGSORT option acknowledged.
+NOTE: PROC SORT statement used.
+NOTE: DATA clean_cases formin_remove
+
+NOTE: Multi-output DATA step splits stream into: clean_cases formin_remove
+
+NOTE: Read 7 rows from formin_11065.
+NOTE: Wrote clean_cases (4 rows, 11 columns).
+NOTE: Wrote formin_remove (3 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=clean_cases
+
+NOTE: PROC PRINT completed: 4 observations printed, 11 variables

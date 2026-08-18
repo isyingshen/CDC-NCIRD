@@ -1,0 +1,10 @@
+                                        COVID Table Row Count (mock local data)
+
+ct_COVID19_NNDSSCasesT1_vw
+--------------------------
+                         4
+                                        COVID Table Row Count (mock local data)
+
+ct_Stage4_11065_vw
+------------------
+                 2

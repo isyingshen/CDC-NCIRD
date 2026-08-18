@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_validate_date",
+  "source_file": "Macros/validate_date.sas",
+  "source_blob_sha": "d2669198eab3600710354bec022a412a457dddcc",
+  "source_commit": "ccd0cb150d226b8211c0f58dcbc39757eec942b9",
+  "notes": "validate_date reconciles a legacy-NETSS-stage date field against its HL7-stage counterpart, classifying each case as both-missing, NETSS-only, HL7-only, unknown ('99999999' sentinel), or a value pair to compare. Mocked a 6-row mapping_validation exercising all five branches plus var_list naming the column pair; macro body copied unmodified. All five classifications produced correctly."
+}

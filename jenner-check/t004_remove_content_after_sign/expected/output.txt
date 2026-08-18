@@ -1,0 +1,7 @@
+                                    testMsgRev1 after stripping content after = or ^
+
+Test_Record_1  Test_Record_4  Test_Record_5
+PID-3          PID-5          PID-8
+PID-3;PID-3    PID-5          PID-8
+PID-3          PID-5          PID-8
+

@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-18T11:00:00Z",
+  "_captured_run_id": "r_be9b64ecc65c44149b13bdd1a3308503",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

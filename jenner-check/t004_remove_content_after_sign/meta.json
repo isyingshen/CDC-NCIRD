@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_remove_content_after_sign",
+  "source_file": "Test-Message-Validation/Remove_content_after_equal_sign COVID v2.sas",
+  "source_blob_sha": "037c2251360b95c8a2bd5cafb420a2738a051811",
+  "source_commit": "ccd0cb150d226b8211c0f58dcbc39757eec942b9",
+  "notes": "Original PROC IMPORTs a jurisdiction's Test Message Review xlsx from a \\\\cdc.gov UNC path and PROC EXPORTs the cleaned workbook back out. Swapped the xlsx import for an inline mock of the 'NCIRD Review' sheet shape (Test_Record_1/4/5) and the export for a PROC PRINT; kept the scan/countc/cats trimming logic (split on '=' or '^', handle semicolon-joined two-part values) byte-for-byte."
+}
