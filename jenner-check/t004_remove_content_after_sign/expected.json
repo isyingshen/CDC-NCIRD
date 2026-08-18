@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T11:00:00Z",
+  "_captured_run_id": "r_9175ee50fa7e4cc48cb01d7b4993725e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote testMsgRev1",
+    "NOTE: PROC PRINT completed: 3 observations"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

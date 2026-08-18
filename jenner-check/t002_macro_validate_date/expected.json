@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-18T11:10:00Z",
+  "_captured_run_id": "r_8975dc77bd544bf38023c77aed8d3461",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Macro variable STG2NETSS1 = netss_onset_dt",
+    "NOTE: PROC PRINT completed: 6 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

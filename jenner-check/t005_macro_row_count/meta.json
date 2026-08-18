@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_row_count",
+  "source_file": "Data-Quality-Check-SAS/Production Row Count.sas",
+  "source_blob_sha": "57acf1907548d6c4405ee9ae3c73741820bef748",
+  "source_commit": "ccd0cb150d226b8211c0f58dcbc39757eec942b9",
+  "notes": "row_count macro (including its %mend row_rount name-mismatch exactly as the author wrote it) counts condition=\"11065\" rows in an NNAD OLEDB view. Swapped the OLEDB libname for two small local mock tables shaped like two of the views the original script counts, and kept two representative %row_count calls in place of the long enumerated list. Output: 4/5 and 2/3 rows correctly match condition 11065."
+}

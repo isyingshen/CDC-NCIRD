@@ -1,0 +1,8 @@
+                                  clean_cases after dedup_case(raw_cases, clean_cases)
+
+report_jurisdiction  local_record_id  n_expandedcaseid  site  result_status  case_status  source_system  wsystem  mmwr_year   n_cdcdate         firstkey
+GA                   REC0001          EXP0001           GA                   OK                       5        1       2023  2023-04-01  GAREC0001
+GA                   REC0001          EXP0001           GA                   OK                       1        1       2023  2023-03-15  GAREC0001GA2023
+NC                   REC0002          EXP0002           NC                   OK                       1        5       2023  2023-05-10  NCEXP0002
+TX                   REC0003          EXP0003           TX                   OK                       1        9       2023  2023-06-01  TXREC0003TX2023
+

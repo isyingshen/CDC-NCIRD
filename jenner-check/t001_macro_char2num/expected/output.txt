@@ -1,0 +1,12 @@
+                                         case_extract after char2num(age_char)
+
+caseid  age_char
+C00001        34
+C00002         7
+C00003        62
+C00004        45
+C00005        19
+C00006        88
+C00007        51
+C00008        23
+
